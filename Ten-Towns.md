@@ -7,3 +7,4 @@ The largest and most "metropolitan" of the Ten Towns. This is the place where mo
 The Northlook Tavern - A small tavern located in Bryn Shander
 
 ## People
+Hruna, Korux & Storn - Dwarven siblings
