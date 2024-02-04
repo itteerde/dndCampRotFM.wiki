@@ -4,7 +4,8 @@ The largest and most "metropolitan" of the Ten Towns. This is the place where mo
 
 
 ## Places
-The Northlook Tavern - A small tavern located in Bryn Shander
+The Northlook Tavern 
+> A small tavern located in Bryn Shander
 
 ## People
 **Hruna, Korux & Storn** 
